@@ -1,3 +1,19 @@
+## 2026-12-01 - Top Stock Market Story
+
+### Jim Cramer Says Anthropic, Not Nvidia, Is ‘the Key to this Market’: ANT Stock Jumps Nearly 16% After Rocky IPO Start
+
+**Source:** Yahoo! Finance: ^GSPC News
+
+Anthropic PBC‘s (NASDAQ:ANT) shares moved above $100 for the first time since its debut, and CNBC’s Jim Cramer believes the stock has become the key to the AI trade. In after-hours trading, the stock is down 1.89%. ANT ‘The Key to This Market’ “This stock, not Nvidia Corp., has become the key to this market,” Cramer said Monday on his show “Mad Money.” He claimed that many investors see artificial intelligence as one big hoax, but argued that the “astounding success” of the Anthropic deal “chang
+
+[Read full article](https://finance.yahoo.com/markets/stocks/articles/jim-cramer-says-anthropic-not-013136279.html?.tsrc=rss)
+
+*Published: Tue, 01 Dec 2026 01:31:36 +0000*
+
+*Relevance score: 13.0*
+
+---
+
 ## 2026-11-28 - Top Stock Market Story
 
 ### S&P 500, Nasdaq End Best Week In Over A Year As AI Optimism Makes Comeback — VZ, ANT, ADBE, TSLA In Focus
