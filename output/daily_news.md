@@ -1,3 +1,19 @@
+## 2026-12-02 - Top Stock Market Story
+
+### Wall Street Futures Point to Mixed Open as Nvidia and Marvell Shares Retreat: Dow Jones, S&P, Nasdaq
+
+**Source:** Yahoo! Finance: ^GSPC News
+
+US stock index futures pointed to a mixed opening on Wednesday, with technology sector weakness weighing on the Nasdaq following several sessions of gains, while the Dow Jones and S&amp;P 500 were positioned to extend their recent advances. Dow Jones futures rose 0.
+
+[Read full article](https://investorshub.advfn.com/market-news/article/41106/wall-street-futures-point-to-mixed-open-as-nvidia-and-marvell-shares-retreat-dow-jones-sp-nasdaq?.tsrc=rss)
+
+*Published: Wed, 02 Dec 2026 14:15:16 +0000*
+
+*Relevance score: 13.0*
+
+---
+
 ## 2026-12-01 - Top Stock Market Story
 
 ### Jim Cramer Says Anthropic, Not Nvidia, Is ‘the Key to this Market’: ANT Stock Jumps Nearly 16% After Rocky IPO Start
