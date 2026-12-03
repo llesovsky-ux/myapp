@@ -1,3 +1,19 @@
+## 2026-12-03 - Top Stock Market Story
+
+### Stock Market Today: Dow Slips After 7 Days of Gains, Nasdaq Rises as Nvidia CEO Huang Testifies in Senate; Bitcoin Plunges on Cybersecurity Fears
+
+**Source:** Yahoo! Finance: ^DJI News
+
+Major stock indexes are mixed in early-afternoon trading Thursday as investors monitor Nvidia CEO Jensen Huang’s appearance at a Senate hearing and digest warnings about rising cybersecurity threats.
+
+[Read full article](https://www.investopedia.com/stock-market-today-dow-jones-s-and-p-500-nasdaq-12032026-12315965?.tsrc=rss)
+
+*Published: Thu, 03 Dec 2026 13:44:37 +0000*
+
+*Relevance score: 15.0*
+
+---
+
 ## 2026-12-02 - Top Stock Market Story
 
 ### Wall Street Futures Point to Mixed Open as Nvidia and Marvell Shares Retreat: Dow Jones, S&P, Nasdaq
