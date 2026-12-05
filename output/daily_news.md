@@ -1,3 +1,19 @@
+## 2026-12-05 - Top Stock Market Story
+
+### S&P 500, Nasdaq End Lower Amid Nvidia Weakness, While Quantum Security Risks Weigh On Bitcoin —  NVDA, TSLA, IBM, ANT In Focus
+
+**Source:** Yahoo! Finance: ^GSPC News
+
+Bitcoin prices hit a two-year low as an appeal from U.S. officials and tech firms to upgrade cyber defenses rattled the sector.
+
+[Read full article](https://stocktwits.com/news-articles/markets/equity/s-and-p-500-nasdaq-end-lower-amid-nvidia-weakness-while-quantum-security-risks-weigh-on-bitcoin-nvda-tsla-ibm-ant-in-focus/cN5IOXGR9sN?.tsrc=rss)
+
+*Published: Fri, 04 Dec 2026 22:58:08 +0000*
+
+*Relevance score: 11.5*
+
+---
+
 ## 2026-12-03 - Top Stock Market Story
 
 ### Stock Market Today: Dow Slips After 7 Days of Gains, Nasdaq Rises as Nvidia CEO Huang Testifies in Senate; Bitcoin Plunges on Cybersecurity Fears
