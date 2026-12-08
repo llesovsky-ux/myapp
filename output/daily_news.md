@@ -1,3 +1,19 @@
+## 2026-12-08 - Top Stock Market Story
+
+### Nasdaq Futures Struggle To Rebound After Tech Rout On AI Jitters, Fed Rate Hike Concerns: TSLA, OKLO, COGT, SOXX In Focus
+
+**Source:** Yahoo! Finance: ^GSPC News
+
+On Monday, the technology trade on Wall Street took a sharp hit amid the ongoing Nvidia scandal and the end of potential merger talks between Tesla and SpaceX.
+
+[Read full article](https://stocktwits.com/news-articles/markets/equity/nasdaq-futures-struggle-to-rebound-after-tech-rout-on-ai-jitters-fed-rate-hike-concerns-tsla-oklo-cogt-soxx-in-focus/cN50ak1R9uW?.tsrc=rss)
+
+*Published: Tue, 08 Dec 2026 03:59:24 +0000*
+
+*Relevance score: 13.5*
+
+---
+
 ## 2026-12-05 - Top Stock Market Story
 
 ### S&P 500, Nasdaq End Lower Amid Nvidia Weakness, While Quantum Security Risks Weigh On Bitcoin —  NVDA, TSLA, IBM, ANT In Focus
