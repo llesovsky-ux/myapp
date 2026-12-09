@@ -1,3 +1,19 @@
+## 2026-12-09 - Top Stock Market Story
+
+### Stock Market Today, Dec. 8: Nasdaq Rebounds as Microsoft Surges 4% and AI Stocks Find Their Footing
+
+**Source:** Yahoo! Finance: ^GSPC News
+
+Markets climbed higher Tuesday as Microsoft helped lift technology stocks and Charter Communications surged more than 11%, setting the stage for a closely watched Federal Reserve decision.
+
+[Read full article](https://www.fool.com/coverage/stock-market-today/2026/12/08/stock-market-today-dec-8-nasdaq-rebounds-as-microsoft-surges-4-and-ai-stocks-find-their-footing/?.tsrc=rss)
+
+*Published: Tue, 08 Dec 2026 22:11:03 +0000*
+
+*Relevance score: 15.5*
+
+---
+
 ## 2026-12-08 - Top Stock Market Story
 
 ### Nasdaq Futures Struggle To Rebound After Tech Rout On AI Jitters, Fed Rate Hike Concerns: TSLA, OKLO, COGT, SOXX In Focus
