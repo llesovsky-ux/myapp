@@ -1,3 +1,19 @@
+## 2026-12-10 - Top Stock Market Story
+
+### The Fed just raised rates for the second time in four months. Why it may take 3 more hikes to tame inflation.
+
+**Source:** MarketWatch.com - Top Stories
+
+The Federal Reserve sent a clear message to Wall Street and Main Street alike: It’s going to jack up interest rates as much as needed to bring stubborn U.S. inflation under control.
+
+[Read full article](https://www.marketwatch.com/story/the-fed-brings-a-knife-to-the-inflation-fight-it-sees-as-many-as-three-rate-hikes-next-year-28d1ed87?mod=mw_rss_topstories)
+
+*Published: Wed, 09 Dec 2026 22:27:00 GMT*
+
+*Relevance score: 15.0*
+
+---
+
 ## 2026-12-09 - Top Stock Market Story
 
 ### Stock Market Today, Dec. 8: Nasdaq Rebounds as Microsoft Surges 4% and AI Stocks Find Their Footing
