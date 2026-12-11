@@ -1,3 +1,19 @@
+## 2026-12-11 - Top Stock Market Story
+
+### Nasdaq, Dow, S&P 500 Futures Extend Selloff Despite Cooler Inflation, Nvidia-Led Tech Rout Deepens — Trump Slams Fed’s ‘INSANE’ Rate Policy
+
+**Source:** Yahoo! Finance: ^GSPC News
+
+U.S. President Donald Trump blamed the central bank for “killing the market” and reiterated that the country’s benchmark interest rates remain too high.
+
+[Read full article](https://stocktwits.com/news-articles/markets/equity/nasdaq-dow-s-and-p-500-futures-extend-selloff-despite-cooler-inflation-nvidia-led-tech-rout-deepens-trump-slams-fed-s-insane-rate-policy/cN5FHPvR9Uj?.tsrc=rss)
+
+*Published: Fri, 11 Dec 2026 02:49:05 +0000*
+
+*Relevance score: 15.5*
+
+---
+
 ## 2026-12-10 - Top Stock Market Story
 
 ### The Fed just raised rates for the second time in four months. Why it may take 3 more hikes to tame inflation.
