@@ -1,3 +1,19 @@
+## 2026-12-12 - Top Stock Market Story
+
+### Stock Market Today, Dec. 11: American Airlines Soars Nearly 10% as Oil Hits a Four-Month Low
+
+**Source:** Yahoo! Finance: ^GSPC News
+
+American Airlines shares surged Friday as a sharp decline in oil prices offered potential relief from one of the airline industry's largest operating expenses.
+
+[Read full article](https://www.fool.com/coverage/stock-market-today/2026/12/11/stock-market-today-dec-11-american-airlines-soars-nearly-10-as-oil-hits-a-four-month-low/?.tsrc=rss)
+
+*Published: Fri, 11 Dec 2026 22:36:53 +0000*
+
+*Relevance score: 9.5*
+
+---
+
 ## 2026-12-11 - Top Stock Market Story
 
 ### Nasdaq, Dow, S&P 500 Futures Extend Selloff Despite Cooler Inflation, Nvidia-Led Tech Rout Deepens — Trump Slams Fed’s ‘INSANE’ Rate Policy
