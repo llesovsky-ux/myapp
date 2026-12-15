@@ -1,3 +1,19 @@
+## 2026-12-15 - Top Stock Market Story
+
+### Dow Jones Futures: S&P 500, Nasdaq, Nvidia Sell Off But Anthropic, SpaceX, Tesla Rally; Oracle Climbs On Earnings
+
+**Source:** Yahoo! Finance: ^DJI News
+
+Dow Jones Futures: The S&amp;P 500, Nasdaq and Nvidia stock sold off Monday, while Anthropic, SpaceX and Tesla rallied.
+
+[Read full article](https://finance.yahoo.com/m/168e3edf-639c-3715-b2fe-d64f7a61200e/dow-jones-futures%3A-s%26p-500%2C.html?.tsrc=rss)
+
+*Published: Tue, 15 Dec 2026 03:26:11 +0000*
+
+*Relevance score: 15.5*
+
+---
+
 ## 2026-12-12 - Top Stock Market Story
 
 ### Stock Market Today, Dec. 11: American Airlines Soars Nearly 10% as Oil Hits a Four-Month Low
