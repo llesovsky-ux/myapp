@@ -1,5 +1,21 @@
 ## 2026-12-16 - Top Stock Market Story
 
+### Dow Jones Futures: AI Leads Market Bounce With Micron Earnings, Lutnick Testimony Due; Tesla's Big California Move
+
+**Source:** Yahoo! Finance: ^GSPC News
+
+AI stocks fueled a market bounce with Micron earnings and Commerce Secretary Lutnick's testimony ahead. F5 Networks, 10X Genomics led new buys.
+
+[Read full article](https://finance.yahoo.com/m/2b3ea87e-8660-3ccb-bb2f-48b8b6b3efc3/dow-jones-futures%3A-ai-leads.html?.tsrc=rss)
+
+*Published: Wed, 16 Dec 2026 23:28:53 +0000*
+
+*Relevance score: 11.5*
+
+---
+
+## 2026-12-16 - Top Stock Market Story
+
 ### Michael Burry Said Gold ‘Will Serve Its Purpose. It Always Has.’ $100,000 in Gold the Day of His 2021 Post Grew to $210,976 by Dec. 11, Beating the S&P 500
 
 **Source:** Yahoo! Finance: ^GSPC News
