@@ -1,3 +1,19 @@
+## 2026-12-16 - Top Stock Market Story
+
+### Michael Burry Said Gold ‘Will Serve Its Purpose. It Always Has.’ $100,000 in Gold the Day of His 2021 Post Grew to $210,976 by Dec. 11, Beating the S&P 500
+
+**Source:** Yahoo! Finance: ^GSPC News
+
+Michael Burry wrote on March 1, 2021 that gold "will serve its purpose. It always has." $100,000 in the biggest gold fund that day grew to about $210,976 through the Dec. 11, 2026 close, ahead of the S&amp;P 500 and inflation.
+
+[Read full article](https://247wallst.com/personal-finance/2026/12/15/michael-burry-said-gold-will-serve-its-purpose-it-always-has-100000-in-gold-the-day-of-his-2021-post-grew-to-210976-by-dec-11-beating-the-sp-500/?.tsrc=rss)
+
+*Published: Tue, 15 Dec 2026 23:53:00 +0000*
+
+*Relevance score: 13.0*
+
+---
+
 ## 2026-12-15 - Top Stock Market Story
 
 ### Dow Jones Futures: S&P 500, Nasdaq, Nvidia Sell Off But Anthropic, SpaceX, Tesla Rally; Oracle Climbs On Earnings
