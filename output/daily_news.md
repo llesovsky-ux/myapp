@@ -1,3 +1,19 @@
+## 2026-12-17 - Top Stock Market Story
+
+### Tesla Rises 4% as AI Rally Lifts Nasdaq Ahead of Micron Earnings
+
+**Source:** Yahoo! Finance: ^IXIC News
+
+Key TakeawaysTesla shares rose 4% this morning with no news from the company, as an AI rally lifted the Nasdaq ahead of Micron’s earnings after today’s close. Sandisk and Applied Digital rose with it, after a report that Anthropic is in talks to raise about $17 billion for Nvidia chips.
+
+[Read full article](https://www.tikr.com/blog/tesla-rises-4-as-ai-rally-lifts-nasdaq-ahead-of-micron-earnings?ref=yahoofinance&tlnk=yf-261217-m3gj9g9c&.tsrc=rss)
+
+*Published: Thu, 17 Dec 2026 18:33:38 +0000*
+
+*Relevance score: 19.0*
+
+---
+
 ## 2026-12-16 - Top Stock Market Story
 
 ### Dow Jones Futures: AI Leads Market Bounce With Micron Earnings, Lutnick Testimony Due; Tesla's Big California Move
