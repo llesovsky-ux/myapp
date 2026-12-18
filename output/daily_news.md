@@ -1,3 +1,19 @@
+## 2026-12-18 - Top Stock Market Story
+
+### CleanSpark sells $372 million in bitcoin to fund Texas AI data centers
+
+**Source:** Yahoo! Finance: ^IXIC News
+
+Scott Melker discusses CleanSpark (CLSK) selling $372 million worth of bitcoin (BTC-USD)  to fund Texas AI data center sites. "The Daily Wolf with Scott Melker" airs every day at 12:00 p.m. Tune in for your daily dose of all things crypto.
+
+[Read full article](https://finance.yahoo.com/video/cleanspark-sells-372-million-bitcoin-190000725.html?.tsrc=rss)
+
+*Published: Fri, 18 Dec 2026 19:00:00 +0000*
+
+*Relevance score: 11.0*
+
+---
+
 ## 2026-12-17 - Top Stock Market Story
 
 ### Tesla Rises 4% as AI Rally Lifts Nasdaq Ahead of Micron Earnings
