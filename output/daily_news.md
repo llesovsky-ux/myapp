@@ -1,3 +1,19 @@
+## 2026-12-21 - Top Stock Market Story
+
+### Stocks Surge Into Year End as Volatility Gauges Tumble and Chipmakers Lead
+
+**Source:** Yahoo! Finance: ^DJI News
+
+Stock Preachers News Commentary - Major indices rallied sharply on Friday, December 18, with the Nasdaq Composite up 1.92% on the day and up 5.51% on the week, leading gains across the board. The S&amp;P 500 rose 1.46% on the day and 3.33% on the week, while the Dow Jones Industrial Average added 1.23% on the day. Volatility collapsed, with the CBOE Volatility Index down 14.67% on the day, and chipmakers led the advance as the full report details the levels to watch heading into the final full tradi
+
+[Read full article](https://finance.yahoo.com/markets/stocks/articles/stocks-surge-end-volatility-gauges-171600035.html?.tsrc=rss)
+
+*Published: Mon, 21 Dec 2026 17:16:00 +0000*
+
+*Relevance score: 13.0*
+
+---
+
 ## 2026-12-18 - Top Stock Market Story
 
 ### CleanSpark sells $372 million in bitcoin to fund Texas AI data centers
