@@ -1,3 +1,19 @@
+## 2026-12-23 - Top Stock Market Story
+
+### Applied Digital’s $41 Billion in Lease Commitments Isn’t Enough for Jim Cramer
+
+**Source:** Yahoo! Finance: ^DJI News
+
+We just published the list of Jim Cramer on 5 Stocks to Buy and 5 to Avoid After the Fed Hike, and Applied Digital Corporation (NASDAQ:APLD) ranked 8th on this list. The Federal Reserve’s December interest rate hike has added another layer of uncertainty to an already struggling US stock market. On December 9, the […]
+
+[Read full article](https://finance.yahoo.com/markets/stocks/articles/applied-digital-41-billion-lease-151420923.html?.tsrc=rss)
+
+*Published: Wed, 23 Dec 2026 15:14:20 +0000*
+
+*Relevance score: 17.0*
+
+---
+
 ## 2026-12-22 - Top Stock Market Story
 
 ### Five Years of Dividends and a Double-Digit Gain in 2026 Have Left $1,000 in Dominion Energy Worth Less Than $1,150
