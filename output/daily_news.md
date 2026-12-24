@@ -1,3 +1,19 @@
+## 2026-12-24 - Top Stock Market Story
+
+### This Gas-Station Pizza Chain Priced Richer Than Nvidia: Casey’s Stock Is Up 43%
+
+**Source:** Yahoo! Finance: ^GSPC News
+
+Casey's sells pizza beside the gas pumps, yet Wall Street now pays more per dollar of its profit than for one of the world's most dominant chipmakers. Before chasing the rally, check what fuel prices, cash flow, and insider selling reveal.
+
+[Read full article](https://247wallst.com/investing/2026/12/24/this-gas-station-pizza-chain-priced-richer-than-nvidia-caseys-stock-is-up-43/?.tsrc=rss)
+
+*Published: Thu, 24 Dec 2026 20:02:34 +0000*
+
+*Relevance score: 11.0*
+
+---
+
 ## 2026-12-23 - Top Stock Market Story
 
 ### Applied Digital’s $41 Billion in Lease Commitments Isn’t Enough for Jim Cramer
