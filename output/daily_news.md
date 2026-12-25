@@ -1,3 +1,19 @@
+## 2026-12-25 - Top Stock Market Story
+
+### CleanSpark (CLSK) Joins the Santa Claus Rally. Is More Upside Ahead?
+
+**Source:** Yahoo! Finance: ^DJI News
+
+CleanSpark Inc. (NASDAQ:CLSK) is one of the 10 Stocks Investors Are Buying in this Santa Claus Rally. CleanSpark rallied for a second day on Thursday, jumping 6.44 percent to close at $5.29 apiece, mirroring a Santa Claus rally in both the equities and crypto markets. Santa Claus rally is a term mainly used in the […]
+
+[Read full article](https://finance.yahoo.com/markets/stocks/articles/cleanspark-clsk-joins-santa-claus-112826461.html?.tsrc=rss)
+
+*Published: Fri, 25 Dec 2026 11:28:26 +0000*
+
+*Relevance score: 14.0*
+
+---
+
 ## 2026-12-24 - Top Stock Market Story
 
 ### This Gas-Station Pizza Chain Priced Richer Than Nvidia: Casey’s Stock Is Up 43%
