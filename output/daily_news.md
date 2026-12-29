@@ -1,3 +1,19 @@
+## 2026-12-29 - Top Stock Market Story
+
+### Axiom Solutions to join S&P 500 as IonQ enters MidCap 400 in index reshuffle
+
+**Source:** Yahoo! Finance: ^GSPC News
+
+Investing.com -- S&amp;P Dow Jones Indices announced a sweeping reshuffle across its flagship equity benchmarks on Monday, highlighted by the addition of Axiom Solutions International Inc to the S&amp;P 500. The incoming spin-off from existing constituent Flex Ltd (NASDAQ:FLEX)), expected to close on January 4, 2027, will replace Aptiv PLC (NYSE:APTV) prior to the market open that same day, before undergoing a Global Industry Classification Standard (GICS) reclassification into the Industrials sector on
+
+[Read full article](https://finance.yahoo.com/markets/stocks/articles/axiom-solutions-join-p-500-230232144.html?.tsrc=rss)
+
+*Published: Mon, 28 Dec 2026 23:02:32 +0000*
+
+*Relevance score: 11.0*
+
+---
+
 ## 2026-12-25 - Top Stock Market Story
 
 ### CleanSpark (CLSK) Joins the Santa Claus Rally. Is More Upside Ahead?
