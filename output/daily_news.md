@@ -1,5 +1,21 @@
 ## 2026-12-29 - Top Stock Market Story
 
+### The Iran war tested crypto. Here's how Dubai and bitcoin fared
+
+**Source:** US Top News and Analysis
+
+The Iran war disrupted Dubai's crypto industry, but exchange flows recovered within weeks. Oil prices and U.S. sanctions could shape what happens in 2027.
+
+[Read full article](https://www.cnbc.com/2026/12/29/dubai-crypto-iran-war-bitcoin.html)
+
+*Published: Tue, 29 Dec 2026 03:44:43 GMT*
+
+*Relevance score: 9.5*
+
+---
+
+## 2026-12-29 - Top Stock Market Story
+
 ### Axiom Solutions to join S&P 500 as IonQ enters MidCap 400 in index reshuffle
 
 **Source:** Yahoo! Finance: ^GSPC News
