@@ -1,3 +1,19 @@
+## 2026-12-30 - Top Stock Market Story
+
+### What Moved SentinelOne Stock On Tuesday?
+
+**Source:** Yahoo! Finance: ^GSPC News
+
+SentinelOne stock climbed 5% to close at a 52-week high of $36.58 on Tuesday, December 29, far outpacing the S&amp;P 500’s 0.3% dip and a modest 0.6% median gain across software peers. With no company-specific earnings or SEC filings driving the move, the rally followed Google’s disclosure that a hacker copied code from two of its Gemini AI models, lifting cybersecurity names broadly. The jump extends SentinelOne’s 1-year gain to roughly 144%, leaving the shares trading at 11 times trailing revenue
+
+[Read full article](https://www.trefis.com/stock/s/articles/640304/what-moved-sentinelone-stock-on-tuesday/2026-12-30?.tsrc=rss)
+
+*Published: Wed, 30 Dec 2026 22:37:14 +0000*
+
+*Relevance score: 14.0*
+
+---
+
 ## 2026-12-29 - Top Stock Market Story
 
 ### The Iran war tested crypto. Here's how Dubai and bitcoin fared
