@@ -1,3 +1,19 @@
+## 2026-12-31 - Top Stock Market Story
+
+### Stock Market Today, Dec. 31: Dow, S&P 500, and Nasdaq Tumble as Oil Surges and Copper Tariffs Shake Wall Street on 2026's Final Trading Day
+
+**Source:** Yahoo! Finance: ^IXIC News
+
+A sharp rise in oil prices and renewed geopolitical uncertainty rattled markets, complicating the outlook for stocks heading into the new year.
+
+[Read full article](https://www.fool.com/coverage/stock-market-today/2026/12/31/stock-market-today-dec-31-dow-s-and-p-500-and-nasdaq-tumble-as-oil-surges-and-copper-tariffs-shake-wall-street-on-2026-s-final-trading-day/?.tsrc=rss)
+
+*Published: Thu, 31 Dec 2026 21:49:41 +0000*
+
+*Relevance score: 11.5*
+
+---
+
 ## 2026-12-30 - Top Stock Market Story
 
 ### What Moved SentinelOne Stock On Tuesday?
