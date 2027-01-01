@@ -1,3 +1,19 @@
+## 2027-01-01 - Top Stock Market Story
+
+### Stock Market Today, Dec. 31: JetBlue Falls 13% as Oil Spike Squeezes Airline Margins
+
+**Source:** Yahoo! Finance: ^IXIC News
+
+On Dec. 31, 2026, JetBlue shares tumbled as jet fuel costs climbed, with heavy short interest adding to the volatility.
+
+[Read full article](https://www.fool.com/coverage/stock-market-today/2026/12/31/stock-market-today-dec-31-jetblue-falls-13-as-oil-spike-squeezes-airline-margins/?.tsrc=rss)
+
+*Published: Thu, 31 Dec 2026 23:19:46 +0000*
+
+*Relevance score: 9.5*
+
+---
+
 ## 2026-12-31 - Top Stock Market Story
 
 ### Stock Market Today, Dec. 31: Dow, S&P 500, and Nasdaq Tumble as Oil Surges and Copper Tariffs Shake Wall Street on 2026's Final Trading Day
